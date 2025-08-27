@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro Corporativo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center p-4 md:p-8">
+  <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg overflow-hidden">
+    <!-- Encabezado -->
+    <div class="bg-indigo-600 py-6 px-8 text-white">
+      <div class="flex items-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7hjuU54lKW-3TLS0z4OGVqdJS9gFU5stPyA&amp;s" alt="Logo Hagemsa" class="mr-4 w-12 h-12 rounded-full"/>
+        <div>
+          <h1 class="text-2xl font-bold">Hagemsa S.A.C.</h1>
+          <p class="text-indigo-100">Registro interno de colaboradores</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario compatible con GoPhish -->
+    <form method="POST" action="" class="p-8">
+      <div class="mb-6">
+        <h2 class="text-xl font-semibold text-gray-800 mb-2">Información del Colaborador</h2>
+        <p class="text-gray-600">Complete sus datos para continuar</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre(s)*</label>
+          <input type="text" id="nombre" name="nombre" required="" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500"/>
+        </div>
+
+        <div>
+          <label for="apellido" class="block text-sm font-medium text-gray-700 mb-1">Apellido(s)*</label>
+          <input type="text" id="apellido" name="apellido" required="" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500"/>
+        </div>
+
+        <div>
+          <label for="dni" class="block text-sm font-medium text-gray-700 mb-1">DNI*</label>
+          <input type="text" id="dni" name="dni" required="" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500" pattern="[0-9]{8}" title="Ingrese 8 dígitos numéricos"/>
+        </div>
+
+        <div>
+          <label for="Telefono" class="block text-sm font-medium text-gray-700 mb-1">Telefono*</label>
+          <input type="text" id="Telefono" name="Telefono" required="" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500" pattern="[0-9]{8}" title="Ingrese 8 dígitos numéricos"/>
+        </div>
+
+        <div>
+          <label for="area" class="block text-sm font-medium text-gray-700 mb-1">Área/Departamento*</label>
+          <select id="area" name="area" required="" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500">
+            <option value="" disabled="" selected="">Seleccione su área</option>
+            <option value="Administración">Administración</option>
+            <option value="RRHH">Recursos Humanos</option>
+            <option value="TI">TI</option>
+            <option value="Seguridad">Seguridad</option>
+            <option value="Finanzas">Finanzas</option>
+            <option value="Operaciones">Operaciones</option>
+            <option value="Logística">Logística</option>
+            <option value="Comercial">Comercial</option>
+            <option value="Mantenimiento">Otros</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-start">
+        <input id="confirmacion" name="confirmacion" type="checkbox" required="" class="w-4 h-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"/>
+        <label for="confirmacion" class="ml-3 text-sm text-gray-700">
+          Confirmo que la información proporcionada es correcta y autorizo su uso para fines internos.
+        </label>
+      </div>
+
+      <div class="mt-8">
+        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-3 px-4 rounded-lg transition">
+          Validar información
+        </button>
+      </div>
+    </form>
+  </div>
+
+
+</body></html>
